@@ -16,6 +16,8 @@ Open-source software may have a competitive advantage in this space because an L
 
 We are testing this hypothesis at RoundtableJS, an open-source JavaScript library for survey programming. Our cloud offering includes a code editor preloaded with the library, letting users program and design surveys using natural language ([link to video](https://www.loom.com/share/7e7f30aa96244542a62d6c6ed125f2d5?sid=01ce3e76-1a48-4222-bd65-6db11ee6a960)). This approach bridges the gap between the flexibility of custom coding and the accessibility of 'no-code' platforms. A non-technical user could request, "Create a multiple-choice question about customer satisfaction with a light blue color scheme," and the LLM will generate the RoundtableJS code.
 
+![image](https://github.com/user-attachments/assets/d6cd9398-4353-453f-a1ca-925ca96989df)
+
 ---
 
 
